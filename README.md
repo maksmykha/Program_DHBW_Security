@@ -1,6 +1,6 @@
 # Security Hub
 
-> **University Project · DHBW** — Collaborative university group project. This is my personal portfolio copy of the [original team repository](https://github.com/DHBW-lecture-containerization-WS2026/Program_DHBW_Security). The team authorship and original project history are retained.
+> **University Project · DHBW** — Collaborative university group project. The team authorship and original project history are retained.
 
 ## Project Description
 
