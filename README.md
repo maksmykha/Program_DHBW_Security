@@ -1,5 +1,7 @@
 # Security Hub
 
+> **University Project · DHBW** — Collaborative university group project. This is my private personal copy of the [original team repository](https://github.com/DHBW-lecture-containerization-WS2026/Program_DHBW_Security). The team authorship and original project history are retained.
+
 ## Project Description
 
 Security Hub ist eine Webanwendung, mit der Benutzer verschiedene Sicherheitsprüfungen an einem zentralen Ort durchführen können.
